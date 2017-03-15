@@ -5,4 +5,4 @@ External documentation references:
 * [Adafruit Motor Shield](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-motor-shield-v2-for-arduino.pdf)
 
 More information:
-* [differential steering](differential steering)
+* [[differential steering]]
